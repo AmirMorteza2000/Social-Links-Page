@@ -1,1 +1,1 @@
-![](Social%Links.png)
+![](SocialLinks.png)
